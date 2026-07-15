@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "mini_katalog (Chrome)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "chrome"
+    },
+    {
+      "name": "mini_katalog (macOS)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "macos"
+    }
+  ]
+}

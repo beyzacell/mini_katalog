@@ -1,0 +1,197 @@
+[
+  {
+    "id": "1",
+    "name": "Apple Watch Series 11",
+    "subtitle": "Smart health companion",
+    "price": 429.0,
+    "imagePath": "assets/images/apple_watch_11.jpg",
+    "category": "Devices",
+    "description": "Apple Watch Series 11 offers advanced health insights, crash detection, and a faster charge. Featuring the new S11 chip, a brighter display, and an even thinner design.",
+    "specifications": {
+      "Chip": "S11 SiP with 4-core Neural Engine",
+      "Display": "Always-On Retina up to 2000 nits",
+      "Battery": "Up to 18 hours of battery life"
+    },
+    "colors": ["Midnight", "Starlight", "Silver", "Pink", "Red"]
+  },
+  {
+    "id": "2",
+    "name": "Apple Watch SE 3",
+    "subtitle": "Essential watch features",
+    "price": 249.0,
+    "imagePath": "assets/images/apple_watch_se_3.jpg",
+    "category": "Devices",
+    "description": "Apple Watch SE 3rd gen delivers all the essentials you love, including activity tracking, heart health notifications, and emergency SOS, at an incredible value.",
+    "specifications": {
+      "Chip": "S9 SiP",
+      "Display": "Retina display up to 1000 nits",
+      "Water Resistance": "Swimproof (50m)"
+    },
+    "colors": ["Midnight", "Starlight", "Silver"]
+  },
+  {
+    "id": "3",
+    "name": "Apple Watch Ultra 3",
+    "subtitle": "The ultimate sports watch",
+    "price": 799.0,
+    "imagePath": "assets/images/apple_watch_ultra_3.jpg",
+    "category": "Devices",
+    "description": "Built for outdoor adventures and high-performance endurance, featuring a rugged black titanium case, dual-frequency GPS, and up to 36 hours of battery life.",
+    "specifications": {
+      "Case": "49mm Black Titanium case",
+      "Display": "Always-On Retina up to 3000 nits",
+      "Battery": "Up to 36 hours of battery life"
+    },
+    "colors": ["Black Titanium", "Natural Titanium"]
+  },
+  {
+    "id": "4",
+    "name": "AirPods 4",
+    "subtitle": "Open-ear sound revolutionized",
+    "price": 129.0,
+    "imagePath": "assets/images/airpods_4.jpg",
+    "category": "Audio",
+    "description": "AirPods 4 deliver an entirely new acoustic architecture, personalized Spatial Audio, and an updated design for a comfortable fit all day long.",
+    "specifications": {
+      "Chip": "H2 headphone chip",
+      "Battery": "Up to 5 hours of listening time",
+      "Charging Case": "USB-C charging case"
+    },
+    "colors": ["White"]
+  },
+  {
+    "id": "5",
+    "name": "AirPods 4 ANC",
+    "subtitle": "Open-ear with noise cancellation",
+    "price": 179.0,
+    "imagePath": "assets/images/airpods_4.jpg",
+    "category": "Audio",
+    "description": "AirPods 4 with Active Noise Cancellation represent a breakthrough in open-ear audio, keeping unwanted background noise out while delivering stellar clarity.",
+    "specifications": {
+      "Chip": "H2 headphone chip",
+      "ANC Modes": "Active Noise Cancellation, Adaptive Audio, Transparency",
+      "Charging Case": "Wireless charging case with speaker"
+    },
+    "colors": ["White"]
+  },
+  {
+    "id": "6",
+    "name": "AirPods Pro 3",
+    "subtitle": "Next-gen active noise cancellation",
+    "price": 249.0,
+    "imagePath": "assets/images/airpods_pro.jpg",
+    "category": "Audio",
+    "description": "Featuring the H3 chip, AirPods Pro 3rd generation deliver twice the noise cancellation, improved adaptive transparency, and hearing health integrations.",
+    "specifications": {
+      "Chip": "Apple H3 headphone chip",
+      "Battery": "Up to 6 hours of listening time",
+      "Bluetooth": "Bluetooth 5.4"
+    },
+    "colors": ["White"]
+  },
+  {
+    "id": "7",
+    "name": "AirPods Max 2",
+    "subtitle": "High-fidelity audio with USB-C",
+    "price": 549.0,
+    "imagePath": "assets/images/airpods_max.jpg",
+    "category": "Audio",
+    "description": "AirPods Max 2 combine high-fidelity audio with premium ANC, now featuring USB-C charging and exciting new color options.",
+    "specifications": {
+      "Chip": "H2 chip in each cup",
+      "Port": "USB-C",
+      "Battery Life": "Up to 20 hours"
+    },
+    "colors": ["Midnight", "Starlight", "Blue", "Purple", "Orange"]
+  },
+  {
+    "id": "8",
+    "name": "iPhone 17 MagSafe Case",
+    "subtitle": "Silicone protection in vibrant colors",
+    "price": 49.0,
+    "imagePath": "assets/images/iphone_17_case.jpg",
+    "category": "Accessories",
+    "description": "Designed by Apple to complement iPhone 17, the Silicone Case with MagSafe is a delightful way to protect your iPhone. The silky, soft-touch finish of the silicone exterior feels great in your hand.",
+    "specifications": {
+      "Material": "Silicone & Microfiber",
+      "Feature": "MagSafe compatible",
+      "Compatibility": "iPhone 17"
+    },
+    "colors": ["Midnight Blue", "Lemon Wash", "Cypress Green", "Soft Pink", "Stone Gray"]
+  },
+  {
+    "id": "9",
+    "name": "iPhone Air Case",
+    "subtitle": "Ultra-thin FineWoven protection",
+    "price": 59.0,
+    "imagePath": "assets/images/iphone_air_case.jpg",
+    "category": "Accessories",
+    "description": "Designed for the ultra-slim iPhone Air, this FineWoven case protects your device while maintaining its remarkably thin profile and sleek aesthetic.",
+    "specifications": {
+      "Material": "FineWoven fabric",
+      "Thickness": "Only 0.8mm",
+      "Compatibility": "iPhone Air"
+    },
+    "colors": ["Mulberry", "Taupe", "Evergreen", "Pacific Blue"]
+  },
+  {
+    "id": "10",
+    "name": "iPhone MagSafe Wallet",
+    "subtitle": "FineWoven card holder with Find My",
+    "price": 59.0,
+    "imagePath": "assets/images/magsafe_wallet.jpg",
+    "category": "Accessories",
+    "description": "Keep your cards close with the FineWoven Wallet with MagSafe. It supports Find My so you can be notified of its last known location if it gets separated.",
+    "specifications": {
+      "Material": "FineWoven fabric",
+      "Capacity": "Up to 3 cards",
+      "Feature": "Find My integration"
+    },
+    "colors": ["Taupe", "Pacific Blue", "Mulberry", "Black"]
+  },
+  {
+    "id": "11",
+    "name": "AirTag Key Ring",
+    "subtitle": "Premium leather tracking holder",
+    "price": 39.0,
+    "imagePath": "assets/images/airtag_keyring.jpg",
+    "category": "Accessories",
+    "description": "The leather key ring is thoughtfully crafted from the finest materials. The stainless steel is as striking as it is strong, while the European leather is specially tanned and soft to the touch.",
+    "specifications": {
+      "Material": "European Leather & Stainless Steel",
+      "Feature": "Secure fit for AirTag",
+      "Colors": "Various colors available"
+    },
+    "colors": ["Saddle Brown", "Midnight", "Forest Green", "Red"]
+  },
+  {
+    "id": "12",
+    "name": "AirTag 4-Pack",
+    "subtitle": "Keep track of more items",
+    "price": 99.0,
+    "imagePath": "assets/images/airtag_4pack.jpg",
+    "category": "Accessories",
+    "description": "AirTag is a super-easy way to keep track of your stuff. Attach one to your keys, slip another in your backpack. And just like that, they’re on your radar in the Find My app.",
+    "specifications": {
+      "Quantity": "4 AirTags",
+      "Battery": "User-replaceable CR2032",
+      "Water Resistance": "IP67 rated"
+    },
+    "colors": ["White"]
+  },
+  {
+    "id": "13",
+    "name": "AirTag Woven Disk Case",
+    "subtitle": "Lightweight woven protective shield",
+    "price": 29.0,
+    "imagePath": "assets/images/airtag_woven.jpg",
+    "category": "Accessories",
+    "description": "Keep your AirTag safe and secure with this lightweight, tightly woven protective disk shield. Comes with a loop attachment for versatile utility.",
+    "specifications": {
+      "Material": "Woven Polyester",
+      "Attachment": "Integrated Loop",
+      "Washable": "Yes"
+    },
+    "colors": ["Melon", "Ocean Blue", "Slate Grey", "Citron"]
+  }
+]
